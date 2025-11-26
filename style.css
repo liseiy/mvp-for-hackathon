@@ -1,0 +1,250 @@
+/* Базовый фон и шрифты */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background: radial-gradient(circle at top left, #1e3a8a, #020617);
+  color: #e5e7eb;
+}
+
+/* Верхняя полоса */
+.topbar {
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.4));
+  border-bottom: 1px solid rgba(148, 163, 184, 0.5);
+  backdrop-filter: blur(18px);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.topbar-subtitle {
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+/* Основной layout */
+.layout {
+  display: flex;
+  gap: 16px;
+  padding: 16px 20px 20px;
+  box-sizing: border-box;
+}
+
+/* Колонки */
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.left {
+  flex: 1.1;
+}
+
+.right {
+  flex: 1.1;
+}
+
+/* Панели (карточки) */
+.panel {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow:
+    0 18px 45px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(148, 163, 184, 0.4);
+  border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.panel h2 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Текстовые поля */
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  padding: 10px;
+  color: #e5e7eb;
+  resize: vertical;
+  font-size: 14px;
+}
+
+/* Кнопки */
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, #22d3ee, #6366f1);
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.4);
+  transition: transform 0.1s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 35px rgba(56, 189, 248, 0.7);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+  box-shadow: none;
+}
+
+/* Строка кнопок */
+.buttons-row {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Подсказки */
+.hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Команда */
+.team-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.team-form input,
+.team-form select {
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  font-size: 13px;
+}
+
+.team-list {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.team-tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.3);
+  border: 1px solid rgba(129, 140, 248, 0.8);
+  font-size: 12px;
+}
+
+/* Канбан-доска */
+.board {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.lane {
+  flex: 1;
+  min-width: 200px;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  padding: 8px;
+}
+
+.lane-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #e5e7eb;
+}
+
+.lane-body {
+  min-height: 200px;
+}
+
+/* Карточки задач */
+.task-card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 10px;
+  padding: 8px 9px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  margin-bottom: 6px;
+  font-size: 13px;
+  cursor: grab;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.9);
+}
+
+.task-title {
+  font-weight: 500;
+}
+
+.task-meta {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+/* Лог */
+.log {
+  height: 220px;
+  overflow-y: auto;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  padding: 8px;
+}
+
+/* Стендап результат */
+.standup-result {
+  margin-top: 8px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  background: #020617;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  padding: 8px;
+}
+
+/* Голосовые кнопки */
+.voice-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+/* Аналитика */
+.analytics {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.analytics-item {
+  flex: 1;
+  background: rgba(15, 23, 42, 0.85);
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  font-size: 12px;
+  color: #cbd5f7;
+}
